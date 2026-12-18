@@ -4,6 +4,9 @@ Drain-health monitoring and early-warning dashboard. The backend is Flask with S
 
 ## Run
 
+Quick start (one command; installs packages, starts the backend on `0.0.0.0:5000`, then starts the simulator): `bash MASTYA-NERUS-Urban/start.sh` (or `bash start.sh blockage` from inside `MASTYA-NERUS-Urban` for a different scenario).
+
+Manual steps:
 1. Install the Python dependencies: `python -m pip install -r MASTYA-NERUS-Urban/requirements.txt`
 2. Start the backend from `MASTYA-NERUS-Urban`: `python -m backend.app`. It serves the frontend and API at `http://127.0.0.1:5000/`.
 3. Feed telemetry from a second terminal in the same folder:
